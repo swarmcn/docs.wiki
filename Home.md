@@ -41,14 +41,12 @@ qq群：87919274
 1、贡献论英雄，蜜蜂来分红；
 2、贡献论英雄，蜜蜂当股东；
 
-技术架构
-－－－－－－－－－
+# 技术架构
 后端：分布式系统架构，springmvc+mybatis+mysql+redis+mongodb＋shiro＋spring boot＋dubbo＋tomcat＋nginx
 web前端：angularjs、seajs、boostrap
 app： android、iOS、微信公众号
 
-捐赠记录
-－－－－－－－－－
+# 捐赠记录
 1、域名: swarmcn.org by Ken Lee
 2、服务器: 阿里云主机 by Ken Lee
 3、100 rmb by Ken Lee;
